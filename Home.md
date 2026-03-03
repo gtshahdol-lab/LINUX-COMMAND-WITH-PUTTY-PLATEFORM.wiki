@@ -1,0 +1,1 @@
+Welcome to the LINUX-COMMAND-WITH-PUTTY-PLATEFORM wiki!
