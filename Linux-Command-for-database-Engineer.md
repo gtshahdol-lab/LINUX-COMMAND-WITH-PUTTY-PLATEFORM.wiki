@@ -19,3 +19,6 @@ Uname-Which oprating System Install
 
 [vijay@localhost ~]$hostname- you can check server name 
 <img width="1240" height="388" alt="image" src="https://github.com/user-attachments/assets/32c40b7a-4c3d-49f6-a0b2-6e123ad239c1" />
+[vijay@localhost ~]$pwd   to know your current location 
+<img width="1217" height="535" alt="image" src="https://github.com/user-attachments/assets/7cead2d9-025a-46ba-ad43-51a09b337317" />
+
