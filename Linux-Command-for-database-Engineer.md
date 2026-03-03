@@ -16,3 +16,6 @@ Uname-Which oprating System Install
 
 [vijay@localhost ~]$cal  -to show current months calender 
 <img width="1188" height="437" alt="image" src="https://github.com/user-attachments/assets/f9f505db-5437-42a5-903e-ff488a0a064f" />
+
+[vijay@localhost ~]$hostname- you can check server name 
+<img width="1240" height="388" alt="image" src="https://github.com/user-attachments/assets/32c40b7a-4c3d-49f6-a0b2-6e123ad239c1" />
